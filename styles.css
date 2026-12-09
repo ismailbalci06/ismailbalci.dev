@@ -1,0 +1,238 @@
+/* Self-hosted fonts — SIL Open Font License 1.1, see fonts/LICENSE-*.txt.
+   latin-ext carries the Turkish characters (İ, ğ, ş); without it they fall back. */
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/dm-sans-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/dm-sans-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/dm-sans-latin-500-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/dm-sans-latin-ext-500-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/dm-sans-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/dm-sans-latin-ext-700-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/dm-mono-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/dm-mono-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/instrument-serif-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/instrument-serif-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/instrument-serif-latin-400-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/instrument-serif-latin-ext-400-italic.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+:root {
+  --paper: #f4f3ef;
+  --ink: #20211f;
+  --text-2: #555650;
+  --text-3: #85867f;
+  --line: #d8d7d0;
+  --rule: #aaa99f;
+  --accent: #315c50;
+  --serif: "Instrument Serif", Georgia, serif;
+  --sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --mono: "DM Mono", ui-monospace, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #131312; --ink: #ece9e1; --text-2: #a6a49b; --text-3: #86847c;
+    --line: #2b2a27; --rule: #4a4842; --accent: #8fbfa8; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #131312; --ink: #ece9e1; --text-2: #a6a49b; --text-3: #86847c;
+  --line: #2b2a27; --rule: #4a4842; --accent: #8fbfa8; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; transition: background .25s ease, color .25s ease; }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.page-shell { width: min(1440px, 100% - 112px); margin: 0 auto; }
+.site-header { height: 92px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+.wordmark { font-size: 19px; font-weight: 700; letter-spacing: -.09em; }
+.wordmark span { color: var(--accent); padding-left: 3px; }
+.main-nav { display: flex; gap: 38px; margin-left: 90px; margin-right: auto; }
+.header-right { display: flex; align-items: center; gap: 26px; }
+.main-nav a, .contact-link { font-size: 12px; color: var(--text-2); transition: color .2s ease; }
+.main-nav a:hover, .contact-link:hover, .text-link:hover, .work-links a:hover, .elsewhere a:hover { color: var(--accent); }
+.contact-link span { margin-left: 7px; color: var(--accent); }
+.theme-toggle { display: inline-flex; align-items: center; gap: 8px; background: none; border: 1px solid var(--line); border-radius: 2px; color: var(--text-2); font: 9px var(--mono); letter-spacing: .08em; padding: 7px 10px; cursor: pointer; transition: border-color .2s ease, color .2s ease; }
+.theme-toggle:hover { color: var(--accent); border-color: var(--rule); }
+.theme-dot { width: 7px; height: 7px; border-radius: 50%; border: 1px solid currentColor; background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
+.hero { padding: 100px 0 28px; min-height: 590px; display: flex; flex-direction: column; justify-content: space-between; }
+.hero-meta, .hero-foot { display: flex; align-items: center; justify-content: space-between; }
+.eyebrow, .section-label, .hero-foot, .hero-index, .site-footer, .work-number { font: 10px var(--mono); letter-spacing: .08em; }
+.eyebrow { color: var(--accent); }
+.availability { color: var(--text-3); font-size: 11px; }
+.availability i { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); margin: 0 7px 1px 0; }
+.hero-main { display: grid; grid-template-columns: 1.45fr .55fr; gap: 70px; align-items: end; padding: 72px 0 65px; }
+h1 { font-size: clamp(60px, 8.4vw, 118px); line-height: .9; letter-spacing: -.085em; font-weight: 500; margin: 0; }
+h1 em, .notes-layout h2 em { font-family: var(--serif); font-weight: 400; letter-spacing: -.045em; }
+h1 em { color: var(--accent); }
+.hero-aside { max-width: 360px; padding-bottom: 7px; }
+.intro { font-size: 15px; line-height: 1.75; color: var(--text-2); margin: 0 0 25px; }
+.text-link { font-size: 11px; border-bottom: 1px solid var(--rule); padding-bottom: 7px; display: inline-flex; gap: 20px; transition: color .2s; }
+.text-link span { color: var(--accent); }
+.hero-foot { color: var(--text-3); line-height: 1.7; }
+.hero-index { color: var(--accent); }
+.manifesto, .work-section, .notes-section, .contact-section { border-top: 1px solid var(--line); padding: 31px 0 110px; }
+.manifesto { display: grid; grid-template-columns: 1fr 1.3fr; gap: 80px; padding-top: 32px; }
+.section-label { color: var(--text-3); white-space: nowrap; }
+.section-label span { color: var(--accent); }
+.manifesto-copy { max-width: 650px; }
+.large-copy { font-size: clamp(32px, 4vw, 52px); letter-spacing: -.055em; line-height: 1.1; margin: -8px 0 28px; }
+.body-copy { max-width: 590px; color: var(--text-2); font-size: 14px; line-height: 1.85; margin: 0 0 17px; }
+.body-copy strong { color: var(--ink); font-weight: 500; }
+.inline-link { color: var(--ink); border-bottom: 1px solid var(--rule); padding-bottom: 2px; transition: color .2s ease; }
+.inline-link:hover { color: var(--accent); }
+.inline-link span { color: var(--accent); margin-left: 4px; }
+.muted { color: var(--text-3); }
+.work-section { padding-bottom: 100px; }
+.section-heading { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 45px; }
+.section-heading > p { font-size: 11px; color: var(--text-3); }
+.work-item { display: grid; grid-template-columns: 70px 1fr; gap: 25px; padding: 28px 0 32px; border-top: 1px solid var(--line); align-items: start; }
+.work-number { color: var(--accent); padding-top: 8px; }
+.work-content h2 { font-size: 25px; letter-spacing: -.05em; font-weight: 500; margin: 0 0 12px; max-width: 760px; }
+.work-content p { font-size: 13px; color: var(--text-2); line-height: 1.75; max-width: 640px; margin: 0 0 14px; }
+.work-content strong { color: var(--ink); font-weight: 500; }
+.work-content code { font: 12px var(--mono); color: var(--ink); }
+.tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 17px; }
+.tags span { border: 1px solid var(--line); border-radius: 2px; padding: 5px 8px; font: 9px var(--mono); color: var(--text-3); }
+.work-links { display: flex; flex-wrap: wrap; gap: 10px; align-items: baseline; margin-top: 18px !important; font: 10px var(--mono) !important; letter-spacing: .04em; }
+.work-links a { color: var(--text-2); border-bottom: 1px solid var(--line); padding-bottom: 3px; transition: color .2s ease; }
+.work-links a span { color: var(--accent); margin-left: 5px; }
+.work-links .sep { color: var(--rule); }
+.notes-section { padding-bottom: 115px; }
+.notes-layout { display: grid; grid-template-columns: 1fr .8fr; gap: 80px; margin: 48px 0 0 20%; }
+.notes-layout h2, .contact-layout h2 { font-size: clamp(43px, 5.5vw, 76px); letter-spacing: -.075em; line-height: .98; font-weight: 500; margin: 0; }
+.notes-layout h2 em { color: var(--accent); }
+.notes-layout > div { padding-top: 5px; }
+.notes-layout .text-link { margin-top: 15px; }
+.contact-section { padding-bottom: 105px; }
+.contact-layout { display: grid; grid-template-columns: 1fr .65fr; gap: 80px; margin-top: 48px; }
+.contact-layout h2 { font-size: clamp(42px, 5vw, 68px); }
+.contact-right { max-width: 360px; padding-top: 7px; }
+.contact-right p { font-size: 14px; line-height: 1.8; color: var(--text-2); margin: 0 0 25px; }
+.email-link { font-family: var(--serif); font-size: 25px; border-bottom: 1px solid var(--rule); padding-bottom: 8px; }
+.email-link span { font: 14px var(--sans); color: var(--accent); margin-left: 8px; }
+.elsewhere { margin: 32px 0 0 !important; font: 10px var(--mono) !important; letter-spacing: .06em; }
+.elsewhere a { color: var(--text-2); border-bottom: 1px solid var(--line); padding-bottom: 3px; }
+.elsewhere a span { color: var(--accent); margin-left: 5px; }
+.elsewhere .sep { color: var(--rule); }
+.site-footer { min-height: 90px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; color: var(--text-3); font-size: 9px; }
+.site-footer .wordmark { color: var(--ink); font: 700 17px var(--sans); letter-spacing: -.09em; }
+.site-footer a:last-child { color: var(--accent); }
+@media (max-width: 760px) {
+  .page-shell { width: calc(100% - 40px); }
+  .site-header { height: 72px; }
+  .main-nav { gap: 15px; margin: 0 auto 0 0; padding-left: 18px; }
+  .main-nav a { font-size: 10px; }
+  .contact-link { display: none; }
+  .header-right { gap: 12px; }
+  .hero { padding-top: 65px; min-height: 550px; }
+  .hero-meta { align-items: flex-start; gap: 20px; flex-direction: column; }
+  .hero-main { display: block; padding: 75px 0 55px; }
+  h1 { font-size: clamp(52px, 13.5vw, 90px); }
+  .hero-aside { margin: 38px 0 0 auto; max-width: 320px; }
+  .hero-foot { font-size: 8px; }
+  .manifesto { grid-template-columns: 1fr; gap: 42px; padding-bottom: 75px; }
+  .work-section, .notes-section, .contact-section { padding-bottom: 75px; }
+  .section-heading { display: block; }
+  .section-heading > p { margin-top: 18px; }
+  .work-item { grid-template-columns: 30px 1fr; gap: 12px; }
+  .work-content h2 { font-size: 20px; }
+  .notes-layout, .contact-layout { grid-template-columns: 1fr; gap: 35px; margin: 42px 0 0; }
+  .notes-layout h2, .contact-layout h2 { font-size: 52px; }
+  .work-links .sep { display: none; }
+  .site-footer { gap: 14px; flex-wrap: wrap; padding: 22px 0; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+@media print {
+  :root { --paper: #fff; --ink: #000; --text-2: #222; --text-3: #444; --line: #bbb; --rule: #999; --accent: #000; }
+  .theme-toggle, .main-nav, .contact-link, .hero-foot, .site-footer a:last-child { display: none; }
+  body { font-size: 11pt; }
+  .hero { min-height: 0; padding: 20px 0; }
+  h1 { font-size: 34pt; }
+  .manifesto, .work-section, .notes-section, .contact-section { padding: 14px 0 22px; break-inside: avoid; }
+  .notes-layout, .contact-layout, .manifesto { grid-template-columns: 1fr; gap: 16px; margin-left: 0; }
+  .notes-layout h2, .contact-layout h2, .large-copy { font-size: 18pt; }
+  .work-links a[href]::after { content: " (" attr(href) ")"; font-size: 8pt; color: #555; }
+}
