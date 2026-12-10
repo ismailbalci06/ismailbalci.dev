@@ -18,6 +18,8 @@ index.html    one page, five sections
 styles.css    light + dark theme, driven by CSS custom properties
 script.js     current year, theme toggle (localStorage)
 fonts/        self-hosted woff2 subsets
+_headers      security headers sent by Cloudflare Pages (CSP, HSTS, frame and
+              permissions policy); the CSP pins the one inline script by hash
 ```
 
 ## Fonts
