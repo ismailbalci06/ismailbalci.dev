@@ -1,0 +1,11 @@
+# Security contact for ismailbalci.dev
+# Format: RFC 9116. Please report privately before any public disclosure.
+#
+# Per RFC 9116 Section 3.1 this file applies only to the host it was
+# retrieved from. Both hosts serve the same site, so both are listed below.
+
+Contact: mailto:ismail@ismailbalci.dev
+Expires: 2027-06-11T00:00:00Z
+Preferred-Languages: tr, en
+Canonical: https://ismailbalci.dev/.well-known/security.txt
+Canonical: https://www.ismailbalci.dev/.well-known/security.txt
